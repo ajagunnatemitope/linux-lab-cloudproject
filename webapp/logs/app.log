@@ -1,0 +1,6 @@
+INFO: Application started successfully
+INFO: Connected to database
+ERROR: Failed to process request - timeout
+INFO: Retrying connection
+ERROR: Database connection lost
+INFO: Application restarting

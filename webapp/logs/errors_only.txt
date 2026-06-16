@@ -1,0 +1,2 @@
+ERROR: Failed to process request - timeout
+ERROR: Database connection lost
